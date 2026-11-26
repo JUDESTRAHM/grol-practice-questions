@@ -1,0 +1,322 @@
+[
+ {
+  "id": "1-2A5",
+  "element": "1",
+  "subelement": "A: Rules & Regulations",
+  "topic": "License Requirements",
+  "question": "What is the minimum radio operator requirement for ships subject to the Great Lakes Radio Agreement?",
+  "choices": [
+   "Third Class Radiotelegraph Operator’s Certificate.",
+   "General Radiotelephone Operator License.",
+   "Marine Radio Operator Permit.",
+   "Restricted Radiotelephone Operator Permit."
+  ],
+  "answer": "C",
+  "explanation": "Ships under the Great Lakes Radio Agreement need at minimum a Marine Radio Operator Permit.",
+  "ref": "FCC Element 1 pool, 1-2A5"
+ },
+ {
+  "id": "1-7B6",
+  "element": "1",
+  "subelement": "B: Communications Procedures",
+  "topic": "Bridge-to-Bridge Operations",
+  "question": "The primary purpose of bridge-to-bridge communications is:",
+  "choices": [
+   "Search and rescue emergency calls only.",
+   "All short-range transmission aboard ship.",
+   "Navigational communications.",
+   "Transmission of Captain's orders from the bridge."
+  ],
+  "answer": "C",
+  "explanation": "Bridge-to-bridge radio exists for navigational communications between vessels, not for general or internal traffic.",
+  "ref": "FCC Element 1 pool, 1-7B6"
+ },
+ {
+  "id": "1-15C1",
+  "element": "1",
+  "subelement": "C: Equipment Operations",
+  "topic": "MF-HF Equipment Controls",
+  "question": "Which modes could be selected to receive vessel traffic lists from high seas shore stations?",
+  "choices": [
+   "AM and VHF-FM.",
+   "ARQ and FEC.",
+   "VHF-FM and SSB.",
+   "SSB and FEC."
+  ],
+  "answer": "D",
+  "explanation": "Vessel traffic lists from high seas coast stations are received in SSB (voice) or FEC (NBDP) modes.",
+  "ref": "FCC Element 1 pool, 1-15C1"
+ },
+ {
+  "id": "1-24D1",
+  "element": "1",
+  "subelement": "D: Other Equipment",
+  "topic": "NAVTEX",
+  "question": "NAVTEX broadcasts are sent:",
+  "choices": [
+   "Immediately following traffic lists.",
+   "In categories of messages indicated by a single letter or identifier.",
+   "On request of maritime mobile stations.",
+   "Regularly, after the radiotelephone silent periods."
+  ],
+  "answer": "B",
+  "explanation": "NAVTEX messages are sent in categories, each marked by a single letter identifier.",
+  "ref": "FCC Element 1 pool, 1-24D1"
+ },
+ {
+  "id": "1-1A2",
+  "element": "1",
+  "subelement": "A: Rules & Regulations",
+  "topic": "Equipment Requirements",
+  "question": "What transmitting equipment is authorized for use by a station in the maritime services?",
+  "choices": [
+   "Transmitters that have been certified by the manufacturer for maritime use.",
+   "Unless specifically excepted, only transmitters certified by the Federal Communications Commission for Part 80 operations.",
+   "Equipment that has been inspected and approved by the U.S. Coast Guard.",
+   "Transceivers and transmitters that meet all ITU specifications for use in maritime mobile service."
+  ],
+  "answer": "B",
+  "explanation": "Part 80 stations may use only transmitters certified by the FCC for Part 80, unless a rule specifically excepts them. Manufacturer, Coast Guard or ITU approval alone does not satisfy this.",
+  "ref": "FCC Element 1 pool, 1-1A2"
+ },
+ {
+  "id": "1-7B3",
+  "element": "1",
+  "subelement": "B: Communications Procedures",
+  "topic": "Bridge-to-Bridge Operations",
+  "question": "When may a bridge-to-bridge transmission be more than 1 watt?",
+  "choices": [
+   "When broadcasting a distress message and rounding a bend in a river or traveling in a blind spot.",
+   "When broadcasting a distress message.",
+   "When rounding a bend in a river or traveling in a blind spot.",
+   "When calling the Coast Guard."
+  ],
+  "answer": "A",
+  "explanation": "Bridge-to-bridge power is 1 watt but may be raised for a distress message and for rounding a bend or in a blind spot, as the key's combined answer states.",
+  "ref": "FCC Element 1 pool, 1-7B3"
+ },
+ {
+  "id": "3-7A1",
+  "element": "3",
+  "subelement": "A: Principles",
+  "topic": "Waveforms",
+  "question": "What is a sine wave?",
+  "choices": [
+   "A constant-voltage, varying-current wave.",
+   "A wave whose amplitude at any given instant can be represented by the projection of a point on a wheel rotating at a uniform speed.",
+   "A wave following the laws of the trigonometric tangent function.",
+   "A wave whose polarity changes in a random manner."
+  ],
+  "answer": "B",
+  "explanation": "A sine wave's instantaneous amplitude equals the projection of a point moving around a circle at a steady speed. That is the definition in the keyed answer.",
+  "ref": "FCC Element 3 pool, 3-7A1"
+ },
+ {
+  "id": "3-10B1",
+  "element": "3",
+  "subelement": "B: Electrical Math",
+  "topic": "Ohm’s Law-2",
+  "question": "What is the peak-to-peak RF voltage on the 50 ohm output of a 100 watt transmitter?",
+  "choices": [
+   "70 volts.",
+   "100 volts.",
+   "140 volts.",
+   "200 volts."
+  ],
+  "answer": "D",
+  "explanation": "Vrms = √(P x R) = √(100 x 50) = 70.7 V. Peak = 70.7 x 1.414 = 100 V, so peak-to-peak = 200 V.",
+  "ref": "FCC Element 3 pool, 3-10B1"
+ },
+ {
+  "id": "3-24C3",
+  "element": "3",
+  "subelement": "C: Components",
+  "topic": "Diodes",
+  "question": "Structurally, what are the two main categories of semiconductor diodes?",
+  "choices": [
+   "Junction and point contact.",
+   "Electrolytic and junction.",
+   "Electrolytic and point contact.",
+   "Vacuum and point contact."
+  ],
+  "answer": "A",
+  "explanation": "Structurally, semiconductor diodes are either junction types or point-contact types.",
+  "ref": "FCC Element 3 pool, 3-24C3"
+ },
+ {
+  "id": "3-29D2",
+  "element": "3",
+  "subelement": "D: Circuits",
+  "topic": "R-L-C Circuits",
+  "question": "What is the approximate magnitude of the impedance of a series R-L-C circuit at resonance?",
+  "choices": [
+   "High, as compared to the circuit resistance.",
+   "Approximately equal to the circuit resistance.",
+   "Approximately equal to XL.",
+   "Approximately equal to XC."
+  ],
+  "answer": "B",
+  "explanation": "At resonance in a series R-L-C circuit, XL and XC cancel, so only the circuit resistance is left, which is the minimum impedance.",
+  "ref": "FCC Element 3 pool, 3-29D2"
+ },
+ {
+  "id": "3-38E6",
+  "element": "3",
+  "subelement": "E: Digital Logic",
+  "topic": "Memory",
+  "question": "What is the name of the random-accessed semiconductor memory IC that must be refreshed periodically to maintain reliable data storage in its memory matrix?",
+  "choices": [
+   "ROM – Read-Only Memory.",
+   "DRAM – Dynamic Random-Access Memory.",
+   "PROM – Programmable Read-Only Memory.",
+   "PRAM – Programmable Random-Access Memory."
+  ],
+  "answer": "B",
+  "explanation": "DRAM (dynamic RAM) stores bits as charge on tiny capacitors, which leak, so it must be refreshed periodically.",
+  "ref": "FCC Element 3 pool, 3-38E6"
+ },
+ {
+  "id": "3-43F2",
+  "element": "3",
+  "subelement": "F: Receivers",
+  "topic": "Oscillators",
+  "question": "What is the oscillator stage called in a frequency synthesizer?",
+  "choices": [
+   "VCO.",
+   "Divider.",
+   "Phase detector.",
+   "Reference standard."
+  ],
+  "answer": "A",
+  "explanation": "The oscillator in a frequency synthesizer is the voltage-controlled oscillator (VCO).",
+  "ref": "FCC Element 3 pool, 3-43F2"
+ },
+ {
+  "id": "3-51G3",
+  "element": "3",
+  "subelement": "G: Transmitters",
+  "topic": "Amplifiers-1",
+  "question": "Which class of amplifier has the highest linearity and least distortion?",
+  "choices": [
+   "Class A.",
+   "Class B.",
+   "Class C.",
+   "Class AB."
+  ],
+  "answer": "A",
+  "explanation": "Class A conducts all the time, so it reproduces the waveform with the least distortion and best linearity, at the cost of efficiency.",
+  "ref": "FCC Element 3 pool, 3-51G3"
+ },
+ {
+  "id": "3-57H2",
+  "element": "3",
+  "subelement": "H: Modulation",
+  "topic": "Frequency Modulation",
+  "question": "What is the deviation ratio for an FM phone signal having a maximum frequency deviation of plus or minus 5 kHz and accepting a maximum modulation rate of 3 kHz?",
+  "choices": [
+   "60",
+   "0.16",
+   "0.6",
+   "1.66"
+  ],
+  "answer": "D",
+  "explanation": "Deviation ratio = 5 kHz / 3 kHz = 1.66.",
+  "ref": "FCC Element 3 pool, 3-57H2"
+ },
+ {
+  "id": "3-61I5",
+  "element": "3",
+  "subelement": "I: Power Sources",
+  "topic": "Batteries-2",
+  "question": "A 6 volt battery with 1.2 ohms internal resistance is connected across two light bulbs in parallel whose resistance is 12 ohms each.  What is the current flow?",
+  "choices": [
+   "0.57 amps.",
+   "0.83 amps.",
+   "1.0 amps.",
+   "6.0 amps."
+  ],
+  "answer": "B",
+  "explanation": "Two 12-ohm bulbs in parallel = 6 ohms; plus 1.2 ohms internal = 7.2 ohms; I = 6 / 7.2 = 0.83 A.",
+  "ref": "FCC Element 3 pool, 3-61I5"
+ },
+ {
+  "id": "3-65J2",
+  "element": "3",
+  "subelement": "J: Antennas",
+  "topic": "Frequency and Bandwidth",
+  "question": "The resonant frequency of a Hertz antenna can be lowered by:",
+  "choices": [
+   "Lowering the frequency of the transmitter.",
+   "Placing an inductance in series with the antenna.",
+   "Placing a condenser in series with the antenna.",
+   "Placing a resistor in series with the antenna."
+  ],
+  "answer": "B",
+  "explanation": "Adding series inductance makes the antenna electrically longer, which lowers its resonant frequency.",
+  "ref": "FCC Element 3 pool, 3-65J2"
+ },
+ {
+  "id": "3-68K3",
+  "element": "3",
+  "subelement": "K: Aircraft",
+  "topic": "Distance Measuring Equipment",
+  "question": "The Distance Measuring Equipment (DME) ground station has a built-in delay between reception of an interrogation and transmission of the reply to allow:",
+  "choices": [
+   "Someone to answer the call.",
+   "The VOR to make a mechanical hook-up.",
+   "Operation at close range.",
+   "Clear other traffic for a reply."
+  ],
+  "answer": "C",
+  "explanation": "The ground station delays its reply so aircraft close to the station can still be handled, allowing operation at close range.",
+  "ref": "FCC Element 3 pool, 3-68K3"
+ },
+ {
+  "id": "3-76L5",
+  "element": "3",
+  "subelement": "L: Installation, Maintenance & Repair",
+  "topic": "Oscilloscopes",
+  "question": "An oscilloscope can be used to accomplish all of the following except:",
+  "choices": [
+   "Measure electron flow with the aid of a resistor.",
+   "Measure phase difference between two signals.",
+   "Measure velocity of light with the aid of a light emitting diode.",
+   "Measure electrical voltage."
+  ],
+  "answer": "C",
+  "explanation": "A scope can show voltage, current (across a resistor) and phase difference, but it can't measure the velocity of light with an LED.",
+  "ref": "FCC Element 3 pool, 3-76L5"
+ },
+ {
+  "id": "3-82M2",
+  "element": "3",
+  "subelement": "M: Communications Technology",
+  "topic": "Types of Transmissions",
+  "question": "Name two types of spread spectrum systems used in most RF communications applications?",
+  "choices": [
+   "AM and FM.",
+   "QPSK or QAM.",
+   "Direct Sequence and Frequency Hopping.",
+   "Frequency Hopping and APSK."
+  ],
+  "answer": "C",
+  "explanation": "The two common spread-spectrum types are direct sequence and frequency hopping.",
+  "ref": "FCC Element 3 pool, 3-82M2"
+ },
+ {
+  "id": "3-88N1",
+  "element": "3",
+  "subelement": "N: Marine",
+  "topic": "FAX, NAVTEX",
+  "question": "What is facsimile?",
+  "choices": [
+   "The transmission of still pictures by slow-scan television.",
+   "The transmission of characters by radioteletype that form a picture when printed.",
+   "The transmission of printed pictures for permanent display on paper.",
+   "The transmission of video by television."
+  ],
+  "answer": "C",
+  "explanation": "Facsimile is transmission of printed pictures and charts so they can be reproduced on paper.",
+  "ref": "FCC Element 3 pool, 3-88N1"
+ }
+]
