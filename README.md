@@ -1,5 +1,7 @@
 # GROL practice questions: FCC Element 1 and 3 (free, explained)
 
+**Printable version:** [GROL-Free-Sample-20-Questions.pdf](GROL-Free-Sample-20-Questions.pdf) (the same 20 questions with the keyed answers and explanations).
+
 20 questions from the official FCC commercial radio operator question pools for Element 1 (Rules and Regulations) and Element 3 (General Radiotelephone), each with the keyed answer, a plain-English explanation and its pool question number. The same set runs as an interactive quiz at **[sentry-grol.judestrahm.workers.dev](https://sentry-grol.judestrahm.workers.dev/)**.
 
 - `questions.json`: the 20 questions as JSON (`id`, `element`, `subelement`, `topic`, `question`, `choices`, `answer`, `explanation`, `ref`)
