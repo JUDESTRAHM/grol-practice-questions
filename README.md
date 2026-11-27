@@ -27,6 +27,8 @@ The full bank is one 193-page PDF: 996 of the 1,044 questions in the FCC Element
 | Element 8 (ship radar, for the Radar Endorsement) | 279 | 144 to 193 |
 
 Price: $24 one-time. Checkout opens soon on [sentry-grol.judestrahm.workers.dev](https://sentry-grol.judestrahm.workers.dev/#get); the 20 free questions and the topic guides are live now.
+
+**Want an email when checkout opens?** Click **Watch** at the top of this repo, choose **Custom**, tick **Releases**, then **Apply**. A release named "Checkout open" is published here the day the full bank goes on sale, and GitHub emails everyone watching releases. Nothing else is sent.
 <!-- look:end -->
 
 <!-- study-guides:start -->
