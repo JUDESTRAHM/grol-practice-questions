@@ -10,6 +10,25 @@
 
 Independent study aid. Not affiliated with or endorsed by the FCC. Question text and answer keys come from the FCC's published pools (US government work); explanations are original. Check the FCC's current pools before your exam.
 
+<!-- look:start -->
+## Look inside the full practice bank
+
+The full bank is one 193-page PDF: 996 of the 1,044 questions in the FCC Element 1, 3 and 8 pools, grouped by subelement in pool order, each followed by its keyed answer and an original explanation that works the math (diagram questions and a few we could not verify are left out). Three real pages:
+
+| Page 43: Electrical Math questions | Page 52: answer key with worked math | Page 145: Element 8 radar questions |
+|---|---|---|
+| ![Page 43 of the PDF](look/electrical-math-questions.jpg) | ![Page 52 of the PDF](look/electrical-math-answers.jpg) | ![Page 145 of the PDF](look/radar-questions.jpg) |
+
+| Section | Questions | Pages |
+|---|---|---|
+| How to use it + question counts | | 2 to 3 |
+| Element 1 (basic radio law and operating practice) | 141 | 4 to 32 |
+| Element 3 (general radiotelephone electronics) | 576 | 33 to 143 |
+| Element 8 (ship radar, for the Radar Endorsement) | 279 | 144 to 193 |
+
+Price: $24 one-time. Checkout opens soon on [sentry-grol.judestrahm.workers.dev](https://sentry-grol.judestrahm.workers.dev/#get); the 20 free questions and the topic guides are live now.
+<!-- look:end -->
+
 <!-- study-guides:start -->
 ## Study guides on the site
 
