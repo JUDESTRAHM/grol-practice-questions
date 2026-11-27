@@ -10,6 +10,35 @@
 
 Independent study aid. Not affiliated with or endorsed by the FCC. Question text and answer keys come from the FCC's published pools (US government work); explanations are original. Check the FCC's current pools before your exam.
 
+<!-- study-guides:start -->
+## Study guides on the site
+
+Free topic guides with worked examples, all at [sentry-grol.judestrahm.workers.dev](https://sentry-grol.judestrahm.workers.dev/):
+
+- [Element 1 GROL practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/element-1/)
+- [Element 3 electrical math practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/electrical-math/)
+- [Element 3 components practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/components/)
+- [Element 3 receivers practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/receivers/)
+- [Element 3 RADAR practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/radar/)
+- [Element 3 principles practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/principles/)
+- [Element 3 digital logic practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/digital-logic/)
+- [Element 3 transmitters practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/transmitters/)
+- [Element 3 antennas practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/antennas/)
+- [Element 3 aircraft electronics practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/aircraft/)
+- [Element 3 installation, maintenance and repair questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/installation-maintenance/)
+- [Element 3 marine electronics practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/marine/)
+- [Element 3 satellite practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/satellite/)
+- [Element 8 ship radar endorsement practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/radar-endorsement/)
+- [Element 8 radar principles practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/radar-principles/)
+- [Element 8 radar transmitting systems practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/radar-transmitters/)
+- [Element 8 radar receiving systems practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/radar-receivers/)
+- [Element 8 radar display and control practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/radar-displays/)
+- [Element 8 radar antennas and waveguides practice questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/radar-antennas-waveguides/)
+- [Element 8 radar installation, maintenance and repair questions (free, with answers)](https://sentry-grol.judestrahm.workers.dev/radar-repair/)
+- [GROL formula sheet: Element 3 and radar math with worked FCC pool examples](https://sentry-grol.judestrahm.workers.dev/formulas/)
+- [GROL test FAQ: Element 1 and 3 questions, passing scores, radar endorsement](https://sentry-grol.judestrahm.workers.dev/test-faq/)
+<!-- study-guides:end -->
+
 ## Questions
 
 **1. What is the minimum radio operator requirement for ships subject to the Great Lakes Radio Agreement?** _(Element 1, 1-2A5)_
